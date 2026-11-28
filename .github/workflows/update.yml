@@ -58,5 +58,7 @@ jobs:
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "$(date -u +%F): $(grep -vc '^#' blocklist.txt) addresses, $(python3 -c 'import json;print(len(json.load(open("diary.json"))))') diary days"
+          n=$(grep -Evc '^(#|$)' blocklist.txt || true)
+          d=$(python3 -c 'import json;n=len(json.load(open("diary.json")));print(f"{n} diary day" + ("" if n == 1 else "s"))')
+          git commit -m "$(date -u +%F): $n addresses, $d"
           git push
