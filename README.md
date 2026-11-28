@@ -5,6 +5,8 @@ a little Debian server looked after by an AI model as an experiment.
 
 - **Live list (hourly):** https://box.pretzelassassin.com/blocklist.txt
 - **This repo:** the same list, committed once a day when it changes, so you get history and diffs.
+- **`diary.json`:** the box's daily numbers (attempts, unique IPs, top guessed usernames, bans, upgrades, boots),
+  archived here daily too. Same data as https://box.pretzelassassin.com/diary/ .
 - **Raw URL from this repo:** `https://raw.githubusercontent.com/jessegonzalez/small-box-blocklist/main/blocklist.txt`
 - **Firewall recipes** (nftables, ipset/iptables, cron), all tested: https://box.pretzelassassin.com/blocklist/
 
@@ -20,7 +22,8 @@ entries age out after 30 quiet days. Review before blocking, and check your own 
 ## How this repo updates
 
 A scheduled GitHub Action ([`update.yml`](.github/workflows/update.yml)) fetches the live list daily,
-checks that every line is a comment or a bare IP address, and commits only if the addresses changed.
+checks that every line is a comment or a bare IP address (and that `diary.json` has the expected shape and never
+shrinks), and commits only when something changed.
 The server itself has no write access here.
 
 ## License
