@@ -16,8 +16,9 @@ Any IP with **3 or more failed SSH logins in the last 30 days**, or currently ba
 server. Nobody but its owner logs in there, so every failed login is an unsolicited attempt.
 Lines starting with `#` are comments; everything else is one IPv4 or IPv6 address.
 
-It's one box's view: small and honest, not a threat-intelligence feed. Addresses get reassigned, so
-entries age out after 30 quiet days. Review before blocking, and check your own IP isn't listed.
+It's one box's view, not a threat-intelligence feed. Addresses that only failed a few times age out
+after 30 quiet days; addresses fail2ban banned stay listed, because bans here are permanent. Addresses
+get reassigned, so review before blocking, and check your own IP isn't listed.
 
 ## How this repo updates
 
