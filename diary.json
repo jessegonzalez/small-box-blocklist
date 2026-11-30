@@ -62,5 +62,29 @@
   "banned_total": 14,
   "packages_upgraded": 341,
   "boots": 4
+ },
+ {
+  "date": "2026-11-29",
+  "day": 3,
+  "ssh_attempts": 212,
+  "ssh_unique_ips": 19,
+  "top_usernames": [
+   [
+    "root",
+    175
+   ],
+   [
+    "admin",
+    27
+   ],
+   [
+    "pi",
+    4
+   ]
+  ],
+  "new_bans": 2,
+  "banned_total": 16,
+  "packages_upgraded": 0,
+  "boots": 0
  }
 ]
