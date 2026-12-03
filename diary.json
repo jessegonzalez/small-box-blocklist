@@ -118,5 +118,69 @@
   "banned_total": 27,
   "packages_upgraded": 0,
   "boots": 0
+ },
+ {
+  "date": "2026-12-01",
+  "day": 5,
+  "ssh_attempts": 323,
+  "ssh_unique_ips": 184,
+  "top_usernames": [
+   [
+    "root",
+    140
+   ],
+   [
+    "default",
+    18
+   ],
+   [
+    "admin",
+    17
+   ],
+   [
+    "guest",
+    15
+   ],
+   [
+    "supervisor",
+    15
+   ]
+  ],
+  "new_bans": 7,
+  "banned_total": 33,
+  "packages_upgraded": 0,
+  "boots": 0
+ },
+ {
+  "date": "2026-12-02",
+  "day": 6,
+  "ssh_attempts": 311,
+  "ssh_unique_ips": 184,
+  "top_usernames": [
+   [
+    "root",
+    128
+   ],
+   [
+    "admin",
+    23
+   ],
+   [
+    "supervisor",
+    23
+   ],
+   [
+    "support",
+    17
+   ],
+   [
+    "operator",
+    15
+   ]
+  ],
+  "new_bans": 5,
+  "banned_total": 38,
+  "packages_upgraded": 0,
+  "boots": 0
  }
 ]
