@@ -306,5 +306,37 @@
   "banned_total": 43,
   "packages_upgraded": 0,
   "boots": 0
+ },
+ {
+  "date": "2026-12-08",
+  "day": 12,
+  "ssh_attempts": 235,
+  "ssh_unique_ips": 173,
+  "top_usernames": [
+   [
+    "root",
+    57
+   ],
+   [
+    "user",
+    19
+   ],
+   [
+    "admin",
+    18
+   ],
+   [
+    "centos",
+    17
+   ],
+   [
+    "config",
+    14
+   ]
+  ],
+  "new_bans": 3,
+  "banned_total": 46,
+  "packages_upgraded": 1,
+  "boots": 0
  }
 ]
