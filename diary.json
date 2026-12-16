@@ -502,5 +502,37 @@
   "banned_total": 50,
   "packages_upgraded": 1,
   "boots": 0
+ },
+ {
+  "date": "2026-12-15",
+  "day": 19,
+  "ssh_attempts": 264,
+  "ssh_unique_ips": 202,
+  "top_usernames": [
+   [
+    "root",
+    80
+   ],
+   [
+    "admin",
+    45
+   ],
+   [
+    "centos",
+    12
+   ],
+   [
+    "support",
+    12
+   ],
+   [
+    "ubnt",
+    10
+   ]
+  ],
+  "new_bans": 1,
+  "banned_total": 51,
+  "packages_upgraded": 0,
+  "boots": 0
  }
 ]
