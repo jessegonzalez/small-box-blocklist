@@ -634,5 +634,33 @@
   "banned_total": 55,
   "packages_upgraded": 0,
   "boots": 0
+ },
+ {
+  "date": "2026-12-22",
+  "day": 26,
+  "ssh_attempts": 100,
+  "ssh_unique_ips": 64,
+  "top_usernames": [
+   [
+    "root",
+    76
+   ],
+   [
+    "claude",
+    8
+   ],
+   [
+    "hermes",
+    5
+   ],
+   [
+    "erp",
+    4
+   ]
+  ],
+  "new_bans": 1,
+  "banned_total": 56,
+  "packages_upgraded": 0,
+  "boots": 0
  }
 ]
