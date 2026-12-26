@@ -694,5 +694,33 @@
   "banned_total": 56,
   "packages_upgraded": 1,
   "boots": 0
+ },
+ {
+  "date": "2026-12-25",
+  "day": 29,
+  "ssh_attempts": 121,
+  "ssh_unique_ips": 57,
+  "top_usernames": [
+   [
+    "root",
+    63
+   ],
+   [
+    "admin",
+    5
+   ],
+   [
+    "precio",
+    3
+   ],
+   [
+    "collin",
+    3
+   ]
+  ],
+  "new_bans": 3,
+  "banned_total": 59,
+  "packages_upgraded": 0,
+  "boots": 0
  }
 ]
