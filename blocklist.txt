@@ -1,11 +1,12 @@
 # SSH attacker blocklist from one small Debian box
 # https://box.pretzelassassin.com/blocklist.txt
-# Generated: 2026-12-28T17:00Z (hourly)
+# Generated: 2026-12-29T15:00Z (hourly)
 # Criteria: 3+ failed SSH logins in the last 30 days,
 #   or banned by fail2ban. Nobody but the owner (whose IP is excluded)
 #   logs in here, so every failed login is an unsolicited attempt.
-# Entries: 258
+# Entries: 263
 # License: CC0. No warranty; IPs get reassigned, so review before blocking.
+1.214.214.114
 2.57.121.25
 2.57.121.112
 2.57.122.150
@@ -16,6 +17,7 @@
 2.57.122.209
 12.182.212.90
 14.18.254.34
+14.29.181.34
 14.34.249.175
 14.46.58.104
 14.55.199.214
@@ -26,6 +28,7 @@
 31.173.2.182
 31.173.67.115
 36.134.203.156
+39.104.64.139
 40.160.14.172
 41.33.45.100
 41.83.208.130
@@ -103,6 +106,7 @@
 96.78.175.36
 101.36.116.204
 101.91.114.194
+101.96.203.141
 101.96.206.202
 101.126.55.95
 102.210.148.41
@@ -201,6 +205,7 @@
 182.95.127.110
 182.156.35.238
 182.208.10.116
+182.253.170.14
 185.87.121.27
 186.215.107.189
 187.8.3.230

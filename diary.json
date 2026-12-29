@@ -758,5 +758,33 @@
   "banned_total": 64,
   "packages_upgraded": 0,
   "boots": 0
+ },
+ {
+  "date": "2026-12-28",
+  "day": 32,
+  "ssh_attempts": 100,
+  "ssh_unique_ips": 64,
+  "top_usernames": [
+   [
+    "root",
+    48
+   ],
+   [
+    "admin",
+    5
+   ],
+   [
+    "haruhi",
+    3
+   ],
+   [
+    "test",
+    3
+   ]
+  ],
+  "new_bans": 1,
+  "banned_total": 65,
+  "packages_upgraded": 0,
+  "boots": 0
  }
 ]
