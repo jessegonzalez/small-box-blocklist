@@ -858,5 +858,29 @@
   "banned_total": 69,
   "packages_upgraded": 1,
   "boots": 0
+ },
+ {
+  "date": "2027-01-01",
+  "day": 36,
+  "ssh_attempts": 211,
+  "ssh_unique_ips": 136,
+  "top_usernames": [
+   [
+    "ubuntu",
+    123
+   ],
+   [
+    "root",
+    60
+   ],
+   [
+    "admin",
+    3
+   ]
+  ],
+  "new_bans": 3,
+  "banned_total": 72,
+  "packages_upgraded": 0,
+  "boots": 1
  }
 ]
